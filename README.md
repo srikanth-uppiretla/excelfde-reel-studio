@@ -1,30 +1,49 @@
 # ExcelFDE Reel Studio
 
-**Paste a new script into Codex.** Codex plans the shots and uses the same logo, typography, illustrations, motion, captions, sound cues and cover layout as the original seven reels. You can also start with a topic or add a voice recording.
+**Open an empty local folder in Codex and paste the prompt below.** Codex downloads the studio, installs the video tools, checks the seven examples and shows you the film 05 preview. No GitHub account or Git installation is required.
+
+[One-page PDF](docs/Quick-Start.pdf) · [Copy the prompt](START-HERE.txt) · [Download the ZIP](https://github.com/srikanth-uppiretla/excelfde-reel-studio/archive/refs/heads/main.zip)
+
+~~~text
+Set up ExcelFDE Reel Studio in this empty folder. Download and extract
+https://github.com/srikanth-uppiretla/excelfde-reel-studio/archive/refs/heads/main.zip
+Open the extracted project, read AGENTS.md and follow the README.
+Run the one-step setup for my computer. Fix setup errors and show me
+the film 05 phone preview. Keep my work local. When I send a script,
+make a new reel in the same style with fresh illustrations and upbeat
+narration. Use my recording or an available authorized AI voice.
+If neither is available, give me a preview and recording kit.
+~~~
+
+**Already downloaded?** Open the folder containing studio.py in Codex. Say “Read AGENTS.md, run the one-step setup and show me the film 05 phone preview.” Keep the whole project together, including the hidden .agents folder.
+
+**For every new reel**, stay in that project and paste a new script or attach a text file. You can also give Codex a topic to write about. For a final recording, attach the audio and say “Finish this episode using my take, check it and give me the posting ZIP.” No need to install again.
 
 ![A fresh script about a 1970 date bug rendered with the shared studio](docs/new-script.png)
 
-These four frames come from the [workshop script](templates/workshop/Script.txt). The date, unit conversion and code are specific to this story. The same renderer makes [all seven original films](reference/Watch%20all.html).
+These frames come from the [workshop script](templates/workshop/Script.txt). To watch all seven example films, open reference/Watch all.html in the extracted folder.
 
-## Start here
+## One-step setup for Codex
 
-1. Extract the entire ZIP. Open the **excelfde-reel-studio** folder containing this README in Codex. Keep the hidden `.agents` folder. The ZIP works without Git.
-2. Have [Python 3.12](https://www.python.org/downloads/) and [Node.js 24 with npm](https://nodejs.org/en/download) available. The first setup needs internet for dependencies. Codex can check the installation for you.
-3. Start a new chat in this folder and paste the following message with your script. You can attach a text file instead.
+Run **one** of the commands below from the extracted project root. If you have an existing project, reuse it. Keep a working copy in a short, writable folder path. Internet is required for the initial downloads.
 
-~~~text
-Read AGENTS.md and use the excelfde-reels skill. Set up and test this studio if needed.
-Make a new ExcelFDE reel from the script below. Preserve my words. Use the same
-style as film 05, with new illustrations that explain this specific story.
-Handle the storyboard, timing, captions, cover, phone checks and export yourself.
-Use the attached narration or an available authorized AI voice with an upbeat,
-encouraging delivery. If neither is available, give me the recording kit and preview.
-Keep everything local.
+**Windows x64** · PowerShell or Command Prompt
 
-[Paste my script here]
+~~~powershell
+.\studio.cmd start
 ~~~
 
-**For the next reel**, just write “New ExcelFDE reel” and paste the next script. For a topic only, ask Codex to write the script first. For a recording, say “Here is the final take for episode 08. Finish the edit and check the export.” For several scripts, ask for a numbered series and a single offline playlist ZIP.
+This launcher downloads portable [Python 3.12 from Astral](https://github.com/astral-sh/python-build-standalone/releases/tag/20261215) and [Node.js 24 with npm](https://nodejs.org/dist/v24.24.0/) into .tools. It verifies both archives by SHA-256 before extraction and uses them only within the launcher. It uses the Windows curl.exe, tar.exe and PowerShell utilities. No machine-wide PATH change is needed. Use the same launcher for every future command, for example `.\studio.cmd preview 08` or `.\studio.cmd build 08`. Do not mix the portable and manual Python environments in the same project.
+
+**macOS or Linux** · Terminal
+
+~~~sh
+python3.12 studio.py start
+~~~
+
+First check for Python 3.12 with venv and Node.js 24 with npm. If missing, use the machine’s supported package manager or a user-local install with the permissions available. This path depends on platform wheels, Chrome or Chromium and codec support. The portable Windows x64 path is the tested one.
+
+**What happens next** · The start command sets up the local environment, runs the test suite, checks the seven reference films and generates a preview of film 05. It installs Remotion, HyperFrames, GSAP, Playwright, FFmpeg and FFprobe. It tries Chrome and downloads Chromium when needed. Open the printed folder, inspect Phone preview.png and Grid preview.png, then show the user the phone preview. For a test with fresh words, follow the [workshop rehearsal](docs/new-script.md#run-the-workshop-rehearsal). Optional local transcription has its own [setup](docs/voice.md).
 
 **Voice availability.** Each reference film has its finished dialogue, cues and mix. New words need your recording or a speech tool available to your Codex workspace. The original presenters’ private voice settings are excluded. The [voice guide](docs/voice.md) describes the delivery and pronunciation. You can make complete visual previews without voice access.
 
@@ -37,7 +56,7 @@ Keep everything local.
 
 ![Seven reference covers](docs/covers.png)
 
-## Setup and self-test for Codex
+## Manual setup for an existing Python and Node installation
 
 Run at the repository root. On macOS or Linux substitute `python3.12` for `py -3.12`. Windows with Python 3.12, Node 24 and Chrome is the tested environment. Other systems depend on platform wheels, Chromium and codec binaries. Setup creates a local virtual environment, installs the locked Node packages and pinned Python dependencies, checks a browser and downloads Chromium if needed. FFmpeg and FFprobe are resolved locally.
 
@@ -59,8 +78,8 @@ Open the printed folder and inspect `Phone preview.png` and `Grid preview.png`. 
 | Deliver a film or troubleshoot | [Quality checks and fixes](docs/verification.md) |
 | Understand how Codex is guided | [Project instructions](AGENTS.md) and [repository skill](.agents/skills/excelfde-reels/SKILL.md) |
 
-## Storage and private sharing
+## Keeping your projects local
 
-The Git bundle contains the history. To use it instead of the ZIP, put it in a new directory and run `git clone excelfde-reel-studio.bundle excelfde-reel-studio`. Open the cloned folder. The project includes its own [Codex instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md) and [local skill](https://learn.chatgpt.com/docs/build-skills). No global skill installation is needed. If the picker is unavailable, ask Codex to read the skill file directly.
+To use Git with history, run `git clone https://github.com/srikanth-uppiretla/excelfde-reel-studio.git`. Open the cloned folder. The project includes its own [Codex instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md) and [local skill](https://learn.chatgpt.com/docs/build-skills). No global skill installation is needed. If the picker is unavailable, ask Codex to read the skill file directly.
 
-Keep the studio private. Use `episodes/<ID>/` for editable projects, `build/<ID>/<version>/` for previews and single-film exports and `deliveries/` for collections. Those directories are ignored by Git. Back up your work separately. To give another editor a new episode, include its approved script, plan, storyboard, sources, post copy, reel.json and authorized final voice, plus any new drawing code or media. Remove raw takes, account files and private evidence. To share finished films, use the generated posting ZIP.
+The repository is public. Keep personal work local. Use `episodes/<ID>/` for editable projects, `build/<ID>/<version>/` for previews and single-film exports and `deliveries/` for collections. Those directories are ignored by Git. Back up your work separately. To give another editor a new episode, include its approved script, plan, storyboard, sources, post copy, reel.json and authorized final voice, plus any new drawing code or media. Remove raw takes, account files and private evidence. To share finished films, use the generated posting ZIP.

@@ -26,7 +26,7 @@ ExcelFDE Brand Kit v1.0 and the owner’s direction established the visual ident
 
 The font license texts are included for [Nunito Sans](../assets/nunitosans-OFL.txt) and [Geist Mono](../assets/geistmono-OFL.txt) from their respective [Nunito Sans](https://github.com/google/fonts/tree/main/ofl/nunitosans) and [Geist Mono](https://github.com/google/fonts/tree/main/ofl/geistmono) distributions. Keep these notices with the project.
 
-The supplied scripts, logos, footage, examples, drawings and finished audio are for authorized ExcelFDE collaboration. This package grants no general public license to the brand, recordings or course material. Keep the repository private. Check applicable terms for the editor’s tooling and intended use before redistribution. No signed-in course material or production credentials are required.
+The studio and its examples are publicly downloadable. This package grants no general public license to the brand, recordings or course material. Check applicable terms for the editor’s tooling and intended use before redistribution. Keep new recordings and private working files local. No signed-in course material or production credentials are required.
 
 ## Suggested episode evidence file
 

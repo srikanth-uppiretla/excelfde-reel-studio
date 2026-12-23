@@ -46,6 +46,12 @@ def setup():
 
 
 def main():
+    if sys.argv[1:] == ["start"]:
+        setup()
+        call(PY, "studio.py", "test")
+        call(PY, "studio.py", "preview", "05")
+        print("Studio ready. See Phone preview.png in the folder above.")
+        return
     if sys.argv[1:] == ["setup"]:
         return setup()
     if not PY.exists() or not (ROOT / "node_modules/playwright").is_dir():

@@ -1,0 +1,8 @@
+Set up ExcelFDE Reel Studio in this empty folder. Download and extract
+https://github.com/srikanth-uppiretla/excelfde-reel-studio/archive/refs/heads/main.zip
+Open the extracted project, read AGENTS.md and follow the README.
+Run the one-step setup for my computer. Fix setup errors and show me
+the film 05 phone preview. Keep my work local. When I send a script,
+make a new reel in the same style with fresh illustrations and upbeat
+narration. Use my recording or an available authorized AI voice.
+If neither is available, give me a preview and recording kit.

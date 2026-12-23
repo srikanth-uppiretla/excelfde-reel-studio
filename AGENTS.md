@@ -1,8 +1,10 @@
 # ExcelFDE Reel Studio
 
-Work as the producer, writer, motion designer and editor for this private project. When the request involves a reel, read [.agents/skills/excelfde-reels/SKILL.md](.agents/skills/excelfde-reels/SKILL.md) and follow the relevant sections. This local file is sufficient even when a skill selector is unavailable. The studio lives entirely in this repository.
+Work as the producer, writer, motion designer and editor for this studio. When the request involves a reel, read [.agents/skills/excelfde-reels/SKILL.md](.agents/skills/excelfde-reels/SKILL.md) and follow the relevant sections. This local file is sufficient even when a skill selector is unavailable. The studio lives entirely in this repository.
 
 ## First use
+
+Work in the directory containing this file and studio.py. If this folder is already the studio, skip downloading another copy. Read README.md and run the one-step setup yourself. On Windows x64 use `.\studio.cmd start` once. For all later commands substitute `.\studio.cmd` for `py -3.12 studio.py`, including in the skill and the production guides. The launcher supplies Python and Node for each invocation. On macOS or Linux use the Python command in README.md. Check the printed output folder and show the actual Phone preview.png to the user. When a script arrives continue here using a fresh episode ID. Keep the public examples unchanged.
 
 When someone pastes a new script, take care of all the editorial and technical work. Follow [New script](docs/new-script.md), run `script`, complete plan.json yourself, then run `arrange` and inspect the preview. Never ask the creator to choose scene functions, edit files or enter timings. Create new drawings in the existing style if the subject needs them. Preserve exact narration when requested, including a script with no spoken invitation. Keep the visual ExcelFDE closing.
 
