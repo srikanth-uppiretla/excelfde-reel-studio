@@ -1,0 +1,188 @@
+{
+  "number": 9,
+  "title": "The 1970 bug",
+  "hook": "Why does it|say 1970?",
+  "alt": "Why did our workshop travel back to 1970?",
+  "goal": "Explain how mismatched time units change a date in JavaScript.",
+  "seconds": 31,
+  "end": "Check the|time units.",
+  "cover": 0,
+  "chapter": "Debugging",
+  "post": "A workshop in 1970? Look at the time units first. Try the same timestamp in seconds and milliseconds. Explore ExcelFDE at excelfde.com.",
+  "evidence": "Practice example. The synthetic timestamp 1798761600 is in seconds. Tested with JavaScript Date in UTC. Passing it directly gives 1970-01-21. Multiplying by 1000 gives 2027-01-01. See tests/test_scripts.py.",
+  "beats": [
+    {
+      "at": 0,
+      "say": "My workshop is in 2027.",
+      "focus": 4,
+      "on": 1.58,
+      "shot": [
+        "Wrong year",
+        "calendar",
+        "21 JAN / UTC",
+        "1970",
+        "Expected 2027",
+        "off"
+      ],
+      "action": "Flag the surprising workshop year."
+    },
+    {
+      "at": 2.36,
+      "say": "Why does the|app say 1970?",
+      "focus": 5,
+      "on": 4.47,
+      "shot": null,
+      "action": "Hold the wrong date as the question lands.",
+      "sound": [
+        4.47,
+        "tap",
+        -30
+      ]
+    },
+    {
+      "at": 5.14,
+      "say": "Follow the time|from the server.",
+      "focus": 5,
+      "on": 7.15,
+      "shot": [
+        "Trace the timestamp",
+        "route",
+        "Data",
+        "API",
+        "App",
+        "Time received",
+        "ok"
+      ],
+      "action": "Trace the workshop time to the app."
+    },
+    {
+      "at": 7.92,
+      "say": "It comes in seconds.",
+      "focus": 3,
+      "on": 9.18,
+      "shot": [
+        "Different units",
+        "compare",
+        "Server",
+        "s",
+        "App",
+        "ms",
+        "Check the units"
+      ],
+      "action": "Follow the seconds label on the left."
+    },
+    {
+      "at": 9.86,
+      "say": "The app expects|milliseconds.",
+      "focus": 3,
+      "on": 11.12,
+      "shot": null,
+      "action": "Read milliseconds on the right."
+    },
+    {
+      "at": 11.79,
+      "say": "One second is a|thousand milliseconds.",
+      "focus": 4,
+      "on": 13.43,
+      "shot": [
+        "Same duration",
+        "compare",
+        "Seconds",
+        "1",
+        "Milliseconds",
+        "1,000",
+        "Same duration"
+      ],
+      "action": "Show the conversion factor.",
+      "sound": [
+        12.2,
+        "connect",
+        -31
+      ]
+    },
+    {
+      "at": 14.57,
+      "say": "Multiply the number|by a thousand.",
+      "focus": 5,
+      "on": 16.75,
+      "shot": [
+        "Convert once",
+        "code",
+        "JAVASCRIPT / UTC",
+        "const s = 1798761600",
+        "new Date(s * 1000)"
+      ],
+      "action": "Reveal the multiplication inside Date."
+    },
+    {
+      "at": 17.35,
+      "say": "Now try the same|event again.",
+      "focus": 3,
+      "on": 18.55,
+      "shot": null,
+      "action": "Hold the expression for a second read."
+    },
+    {
+      "at": 20.14,
+      "say": "January first, 2027.",
+      "focus": 2,
+      "on": 21.04,
+      "shot": [
+        "Same workshop",
+        "calendar",
+        "01 JAN / UTC",
+        "2027",
+        "Correct date",
+        "ok"
+      ],
+      "action": "Bring back the same calendar with the corrected date.",
+      "sound": [
+        20.62,
+        "confirm",
+        -28
+      ]
+    },
+    {
+      "at": 21.64,
+      "say": "That is the right date!",
+      "focus": 3,
+      "on": 22.88,
+      "shot": null,
+      "action": "Let the new year register."
+    },
+    {
+      "at": 24,
+      "say": "Next time a date|looks strange,",
+      "focus": 3,
+      "on": 25.17,
+      "shot": [
+        "Check both results",
+        "tests",
+        "WORKSHOP / UTC",
+        "Raw value|1970",
+        "× 1000|2027"
+      ],
+      "action": "Compare both results on one screen."
+    },
+    {
+      "at": 26.79,
+      "say": "check the units first.",
+      "focus": 2,
+      "on": 27.61,
+      "shot": null,
+      "action": "Keep both years visible."
+    },
+    {
+      "at": 28.72,
+      "say": "Explore ExcelFDE.",
+      "focus": 1,
+      "on": 29.26,
+      "shot": [
+        "Explore ExcelFDE",
+        "end",
+        "APIs   /   Debugging"
+      ],
+      "action": "Hold the official icon and URL."
+    }
+  ]
+}

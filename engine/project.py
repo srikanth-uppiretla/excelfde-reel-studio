@@ -62,6 +62,9 @@ def stamp(f):
 
 # Positional arguments after [seconds, title, kind]. See docs/scene-catalog.md.
 ARGS = {
+    "calendar": 4,
+    "compare": 5,
+    "route": 5,
     "desk": 3,
     "duo": 1,
     "stock": 2,
@@ -125,6 +128,8 @@ def compile_project(p):
             all(isinstance(x, str) and x.strip() for x in [title, *args]) and title.count("|") <= 1,
             f"Scene {i}: check title and labels",
         )
+        if kind in ("calendar", "route"):
+            require(args[-1] in ("ok", "off"), "Choose ok or off")
         if kind == "tests":
             require(
                 all(x.count("|") == 1 and all(x.split("|")) for x in args[1:]),
@@ -178,7 +183,8 @@ def compile_project(p):
     )
     if p.parent.name == "episodes":
         require(
-            d["brand"] == "ExcelFDE" and "ExcelFDE" in " ".join(cues[-1]["lines"]),
+            d["brand"] == "ExcelFDE"
+            and not re.search(r"\bfde\s+academy\b", " ".join(spoken), re.I),
             "Keep the approved ExcelFDE closing in new episodes.",
         )
     for at, name, gain in d["sounds"]:

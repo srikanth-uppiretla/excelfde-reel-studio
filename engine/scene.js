@@ -616,7 +616,66 @@
     box(145, 1102, 732, 127, 70, I);
     tx("excelfde.com", M, 1166, 84, L, 920);
   }
+  // Generic scene types for new scripts. Keep the safe zones and visual grammar.
+  function calendar(month, year, note, state) {
+    const good = state === "ok";
+    group(M, 826, 1, 0, 1, () => {
+      box(-274, -164, 560, 347, 34, I);
+      box(-281, -173, 560, 347, 34, W, I, 6);
+      box(-279, -172, 556, 105, [31, 31, 0, 0], good ? L : mint, I, 5);
+      for (let x of [-187, -98, 98, 187])
+        box(x - 10, -205, 20, 64, 10, C, I, 5);
+      tx(month, 0, -109, 53, I, 870, false, 506);
+      group(0, 51, 1, -0.03 * (1 - pop(a)), 1, () => {
+        tx(year, 0, 7 + 18 * (1 - pop(a)), 160, I, 920, true, 490);
+      });
+      if (good) tick(243, 138, 1.34);
+    });
+    fly(a + 0.33, () => status(note, 1142, good));
+  }
+  function compare(leftLabel, leftValue, rightLabel, rightValue, verdict) {
+    const k = e(a + 0.31, 0.7);
+    for (let i = 0; i < 2; i++) {
+      const x = 296 + i * 432;
+      box(x - 162, 697, 324, 298, 23, i ? mint : W, I, 5);
+      mono(i ? rightLabel : leftLabel, x, 766, 36, G, "center", 289);
+      line(x - 132, 821, x + 132, 821, stone, 4);
+      if (i)
+        fly(a + 0.58, () => tx(rightValue, x, 906, 72, I, 860, false, 281));
+      else tx(leftValue, x, 906, 72, I, 860, false, 281);
+    }
+    line(469, 851, 469 + k * 79, 851, I, 7);
+    if (k > 0.9) path("M531 834L549 851L531 868", null, I, 7);
+    fly(a + 0.99, () => status(verdict, 1141, true));
+  }
+  function route(left, mid, right, result, state) {
+    const off = state === "off";
+    for (let i = 0; i < 2; i++) {
+      let x = 241 + i * 269,
+        y = 827,
+        k = e(a + 0.2 + i * 0.45, 0.45);
+      line(x, y, x + 269, y, stone, 7);
+      line(x, y, x + 269 * k, y, off ? G : teal, 7);
+      dot(x + 269 * k, y, 12, L, I, 3);
+      if (off) {
+        dot(x + 134, y, 24, C, I, 4);
+        for (let v of [-1, 1])
+          line(x + 123, y + 11 * v, x + 145, y - 11 * v, I, 6);
+      }
+    }
+    [left, mid, right].forEach((label, i) => {
+      let x = 241 + i * 269;
+      dot(x, 827, 106, W, I, 5);
+      symbol(label, x, 827, 0.76 + 0.12 * pop(a + i * 0.33));
+      tx(label, x, 998, 48, I, 860, false, 245);
+    });
+    fly(a + 0.87, () => status(result, 1150, !off));
+  }
+
   const types = {
+    calendar,
+    compare,
+    route,
     desk,
     duo,
     stock,

@@ -1,0 +1,9 @@
+My workshop is in 2027. Why does the app say 1970?
+
+Follow the time from the server. It comes in seconds. The app expects milliseconds.
+
+One second is a thousand milliseconds. Multiply the number by a thousand. Now try the same event again.
+
+January first, 2027. That is the right date!
+
+Next time a date looks strange, check the units first. Explore ExcelFDE.

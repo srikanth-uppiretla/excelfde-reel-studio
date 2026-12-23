@@ -121,6 +121,8 @@ def main():
     parser.add_argument(
         "action",
         choices=[
+            "script",
+            "arrange",
             "doctor",
             "new",
             "check",
@@ -140,6 +142,16 @@ def main():
     mode = args.action
     keys = args.ids
     tools = configure()
+    if mode == "script":
+        from .script import start
+
+        require(len(keys) == 2, "Use script ID script.txt")
+        return start(*keys)
+    if mode == "arrange":
+        from .script import arrange
+
+        require(len(keys) == 1, "Use arrange ID")
+        return arrange(source(keys[0]))
     if mode == "doctor":
         return doctor(tools)
     if mode == "test":
