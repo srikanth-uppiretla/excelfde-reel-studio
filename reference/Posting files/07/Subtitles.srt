@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:02,650
+How many tutorials
+have you watched?
+
+2
+00:00:02,650 --> 00:00:03,800
+More importantly,
+
+3
+00:00:03,800 --> 00:00:05,567
+what have you built?
+
+4
+00:00:05,567 --> 00:00:07,683
+Watching someone
+build an application
+
+5
+00:00:07,683 --> 00:00:08,767
+is different from
+
+6
+00:00:08,767 --> 00:00:10,700
+understanding
+the problem,
+
+7
+00:00:10,700 --> 00:00:12,467
+designing the solution,
+
+8
+00:00:12,467 --> 00:00:13,833
+writing the code,
+
+9
+00:00:13,833 --> 00:00:16,050
+and fixing what breaks.
+
+10
+00:00:16,050 --> 00:00:17,833
+Develop those
+practical skills
+
+11
+00:00:17,833 --> 00:00:20,533
+through a structured
+engineering curriculum
+
+12
+00:00:20,533 --> 00:00:22,733
+and work toward
+a project
+
+13
+00:00:22,733 --> 00:00:24,783
+you can demonstrate.
+
+14
+00:00:24,783 --> 00:00:27,050
+Ready to take
+your next step?
+
+15
+00:00:27,050 --> 00:00:29,767
+Explore the FDE Academy
+
+16
+00:00:29,767 --> 00:00:32,883
+by ExcelFDE.
+

@@ -1,0 +1,226 @@
+{
+  "number": 3,
+  "title": "Is Learning Python Enough",
+  "hook": "Is learning|Python enough?",
+  "alt": "Your Python code runs. Can a student use it to find a free desk?",
+  "goal": "Use an API to make a Python result available to another person.",
+  "seconds": 34,
+  "end": "Learn the skills.|Connect the systems.|Build the solution.",
+  "cover": 6,
+  "brand": "FDE Academy",
+  "chapter": "FDE ACADEMY",
+  "roadmap": false,
+  "originalPace": false,
+  "scenes": [
+    [
+      0,
+      "Is learning|Python enough?",
+      "desk",
+      "Python",
+      "Run",
+      "Pass"
+    ],
+    [
+      3.76,
+      "In the library…",
+      "duo",
+      "Is desk B4 free?"
+    ],
+    [
+      6.91,
+      "A script on your laptop",
+      "code",
+      "PYTHON",
+      "free = total - used",
+      "print(free)   # 1"
+    ],
+    [
+      9.59,
+      "How does it get out?",
+      "flow",
+      "Data",
+      "API",
+      "App",
+      "off"
+    ],
+    [
+      11.75,
+      "Find the bug",
+      "code",
+      "API  /  CHECK THE PATH",
+      "/desk/B4    404",
+      "/desks/B4   200"
+    ],
+    [
+      15.33,
+      "Connect the pieces",
+      "flow",
+      "Data",
+      "API",
+      "App"
+    ],
+    [
+      18.53,
+      "One free desk",
+      "seats",
+      "B4",
+      "Free",
+      "3 of 4 taken"
+    ],
+    [
+      20.34,
+      "Test the last booking",
+      "seats",
+      "B4",
+      "Taken",
+      "4 of 4 taken"
+    ],
+    [
+      21.96,
+      "Ready to deploy",
+      "tests",
+      "DESK B4",
+      "Open|Free",
+      "Booked|Taken"
+    ],
+    [
+      23.58,
+      "One working app",
+      "flow",
+      "Python",
+      "API",
+      "App"
+    ],
+    [
+      26,
+      "Your next project",
+      "end",
+      "Python   /   Debugging"
+    ]
+  ],
+  "captions": [
+    [
+      0.0,
+      "You’ve learned Python.",
+      2,
+      0.76667
+    ],
+    [
+      1.7,
+      "Maybe you’ve built|a few projects.",
+      5,
+      2.83333
+    ],
+    [
+      3.88333,
+      "But can you solve|a real business problem?",
+      7,
+      5.86667
+    ],
+    [
+      7.0,
+      "Real applications|need more than code.",
+      5,
+      8.8
+    ],
+    [
+      9.7,
+      "They need APIs,|databases,",
+      2,
+      9.98333
+    ],
+    [
+      11.8,
+      "debugging,|system design,",
+      0,
+      11.83333
+    ],
+    [
+      13.68333,
+      "and often AI.",
+      2,
+      14.3
+    ],
+    [
+      15.46667,
+      "The real challenge is",
+      1,
+      15.58333
+    ],
+    [
+      16.88333,
+      "bringing those|skills together",
+      2,
+      17.53333
+    ],
+    [
+      18.68333,
+      "to build|something useful,",
+      1,
+      18.93333
+    ],
+    [
+      20.45,
+      "reliable, and ready|to deploy.",
+      0,
+      20.61667
+    ],
+    [
+      23.33333,
+      "Ready to move beyond|isolated skills?",
+      5,
+      24.8
+    ],
+    [
+      25.88333,
+      "Explore the practical|engineering journey",
+      3,
+      27.06667
+    ],
+    [
+      28.3,
+      "at ExcelFDE",
+      1,
+      29.26667
+    ],
+    [
+      30.61667,
+      "FDE Academy.",
+      0,
+      30.61667,
+      33.88333
+    ]
+  ],
+  "sounds": [
+    [
+      4.18,
+      "tap",
+      -28
+    ],
+    [
+      10.54,
+      "connect",
+      -28
+    ],
+    [
+      16.28,
+      "connect",
+      -28
+    ],
+    [
+      20.68,
+      "confirm",
+      -28
+    ],
+    [
+      24.53,
+      "connect",
+      -28
+    ],
+    [
+      26.34,
+      "confirm",
+      -28
+    ]
+  ]
+}

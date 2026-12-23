@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:01,883
+When a customer says,
+
+2
+00:00:01,883 --> 00:00:03,550
+‘We need AI,’
+
+3
+00:00:03,550 --> 00:00:05,000
+what’s the first thing
+
+4
+00:00:05,000 --> 00:00:07,200
+a great engineer
+should do?
+
+5
+00:00:07,200 --> 00:00:09,300
+Not immediately
+start coding.
+
+6
+00:00:09,300 --> 00:00:12,400
+First, understand
+the actual problem.
+
+7
+00:00:12,400 --> 00:00:14,900
+An FDE combines
+technical skills
+
+8
+00:00:14,900 --> 00:00:16,750
+with customer
+discovery,
+
+9
+00:00:16,750 --> 00:00:19,217
+problem-solving,
+communication,
+
+10
+00:00:19,217 --> 00:00:21,050
+and implementation.
+
+11
+00:00:21,050 --> 00:00:22,900
+Because the best
+solution
+
+12
+00:00:22,900 --> 00:00:26,167
+isn’t the one
+with the most AI.
+
+13
+00:00:26,167 --> 00:00:27,583
+It’s the one
+that solves
+
+14
+00:00:27,583 --> 00:00:29,633
+the right problem.
+
+15
+00:00:29,633 --> 00:00:31,717
+Discover how Forward
+Deployed Engineers
+
+16
+00:00:31,717 --> 00:00:33,533
+think, build,
+and deliver
+
+17
+00:00:33,533 --> 00:00:36,883
+with ExcelFDE.
+

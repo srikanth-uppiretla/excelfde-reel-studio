@@ -1,0 +1,9 @@
+When a customer says, ‘We need AI,’ what’s the first thing a great engineer should do?
+
+Not immediately start coding. First, understand the actual problem.
+
+An FDE combines technical skills with customer discovery, problem-solving, communication, and implementation.
+
+Because the best solution isn’t the one with the most AI. It’s the one that solves the right problem.
+
+Discover how Forward Deployed Engineers think, build, and deliver with ExcelFDE.

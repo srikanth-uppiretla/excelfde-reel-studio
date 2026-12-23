@@ -1,0 +1,5 @@
+An AI answer is easier to check when you can open the source. Watch a leave request go through a permissions check and find the right policy.
+
+Explore ExcelFDE at https://excelfde.com/#roadmap
+
+#ExcelFDE #ForwardDeployedEngineer #EngineeringStudents

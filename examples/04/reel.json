@@ -1,0 +1,241 @@
+{
+  "number": 4,
+  "title": "The Engineer Who Understands the Business",
+  "hook": "“We need AI!”|What do you ask?",
+  "alt": "Before you open your editor, can you show me where the work slows down?",
+  "goal": "Find the repeated task before choosing a tool.",
+  "seconds": 37,
+  "end": "Understand the problem|before building|the solution.",
+  "cover": 0,
+  "brand": "FDE Academy",
+  "chapter": "FDE ACADEMY",
+  "roadmap": false,
+  "originalPace": false,
+  "scenes": [
+    [
+      0,
+      "“We need AI!”",
+      "duo",
+      "Where do we start?"
+    ],
+    [
+      3.58,
+      "Your first move?",
+      "desk",
+      "Ask",
+      "Listen",
+      "Map"
+    ],
+    [
+      7.14,
+      "Pause the code",
+      "code",
+      "CUSTOMER INTERVIEW",
+      "What slows you down?",
+      "Show me one order."
+    ],
+    [
+      9.29,
+      "Watch one order",
+      "order",
+      "Copy by hand",
+      "A17",
+      "A17"
+    ],
+    [
+      12.42,
+      "Spot the extra step",
+      "order",
+      "Typed twice",
+      "A17",
+      "A17"
+    ],
+    [
+      15.06,
+      "Ask the team",
+      "duo",
+      "I type it in twice."
+    ],
+    [
+      16.77,
+      "Use the order ID",
+      "flow",
+      "Order",
+      "API",
+      "Queue"
+    ],
+    [
+      19.21,
+      "Try it together",
+      "order",
+      "Copied by API",
+      "A17",
+      "A17"
+    ],
+    [
+      21.09,
+      "Check the result",
+      "tests",
+      "ORDER A17",
+      "First send|Added",
+      "Retry|No copy"
+    ],
+    [
+      24.1,
+      "What changed?",
+      "order",
+      "One entry",
+      "A17",
+      "A17"
+    ],
+    [
+      26.1,
+      "That saves a step",
+      "duo",
+      "I only type it once!"
+    ],
+    [
+      29.43,
+      "Start with the problem",
+      "end",
+      "Discovery   /   Integration"
+    ]
+  ],
+  "captions": [
+    [
+      0.0,
+      "When a customer says,",
+      2,
+      0.53333
+    ],
+    [
+      1.88333,
+      "‘We need AI,’",
+      1,
+      2.31667
+    ],
+    [
+      3.55,
+      "what’s the first thing",
+      0,
+      3.55
+    ],
+    [
+      5.0,
+      "a great engineer|should do?",
+      2,
+      5.51667
+    ],
+    [
+      7.2,
+      "Not immediately|start coding.",
+      1,
+      7.53333
+    ],
+    [
+      9.3,
+      "First, understand|the actual problem.",
+      4,
+      11.01667
+    ],
+    [
+      12.4,
+      "An FDE combines|technical skills",
+      4,
+      14.11667
+    ],
+    [
+      14.9,
+      "with customer|discovery,",
+      2,
+      15.63333
+    ],
+    [
+      16.75,
+      "problem-solving,|communication,",
+      0,
+      16.75
+    ],
+    [
+      19.21667,
+      "and implementation.",
+      1,
+      19.38333
+    ],
+    [
+      21.05,
+      "Because the best|solution",
+      3,
+      21.8
+    ],
+    [
+      22.9,
+      "isn’t the one|with the most AI.",
+      5,
+      24.48333
+    ],
+    [
+      26.16667,
+      "It’s the one|that solves",
+      4,
+      27.18333
+    ],
+    [
+      27.58333,
+      "the right problem.",
+      2,
+      28.26667
+    ],
+    [
+      29.63333,
+      "Discover how Forward|Deployed Engineers",
+      4,
+      31.23333
+    ],
+    [
+      31.71667,
+      "think, build,|and deliver",
+      1,
+      32.31667
+    ],
+    [
+      33.53333,
+      "with ExcelFDE.",
+      1,
+      33.61667,
+      36.88333
+    ]
+  ],
+  "sounds": [
+    [
+      4.0,
+      "tap",
+      -28
+    ],
+    [
+      9.71,
+      "tap",
+      -28
+    ],
+    [
+      15.48,
+      "tap",
+      -28
+    ],
+    [
+      19.63,
+      "tap",
+      -28
+    ],
+    [
+      24.52,
+      "tap",
+      -28
+    ],
+    [
+      29.77,
+      "confirm",
+      -28
+    ]
+  ]
+}

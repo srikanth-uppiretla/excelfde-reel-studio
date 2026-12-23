@@ -1,0 +1,5 @@
+Take one problem from campus. Build the smallest version you can test. Then show a friend what happens when the room fills up.
+
+Explore the FDE Academy at https://excelfde.com/#roadmap
+
+#ExcelFDE #ForwardDeployedEngineer #EngineeringStudents

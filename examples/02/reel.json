@@ -1,0 +1,265 @@
+{
+  "number": 2,
+  "title": "Everyone Is Building AI. Who Makes It Work",
+  "hook": "Great demo.|Will it work?",
+  "alt": "Can your AI demo tell a customer what is actually in stock?",
+  "goal": "Connect an answer to a current data source and test both cases.",
+  "seconds": 39,
+  "end": "From AI demos to|real-world solutions.",
+  "cover": 1,
+  "brand": "FDE Academy",
+  "chapter": "FDE ACADEMY",
+  "roadmap": false,
+  "originalPace": false,
+  "scenes": [
+    [
+      0,
+      "Great AI demo!",
+      "chat",
+      "Blue bag in stock?",
+      "Yes!",
+      "Sample data"
+    ],
+    [
+      2.89,
+      "At the warehouse…",
+      "stock",
+      "?",
+      "No connection"
+    ],
+    [
+      5.26,
+      "Can it check?",
+      "flow",
+      "AI",
+      "API",
+      "Stock",
+      "off"
+    ],
+    [
+      7.45,
+      "A confident answer",
+      "chat",
+      "Blue bag in stock?",
+      "Yes!",
+      "Unverified demo"
+    ],
+    [
+      9.56,
+      "What does the team see?",
+      "stock",
+      "0",
+      "Sold out"
+    ],
+    [
+      12.64,
+      "Two separate systems",
+      "flow",
+      "AI",
+      "API",
+      "Stock",
+      "off"
+    ],
+    [
+      15,
+      "Who has to check?",
+      "duo",
+      "I check every order."
+    ],
+    [
+      17.95,
+      "Find the missing link",
+      "stock",
+      "0",
+      "Read the stock count"
+    ],
+    [
+      20.21,
+      "Connect the API",
+      "flow",
+      "Bag",
+      "API",
+      "Stock"
+    ],
+    [
+      22.08,
+      "Test both answers",
+      "tests",
+      "BAGS IN STOCK",
+      "0 bags|Sold out",
+      "3 bags|Available"
+    ],
+    [
+      24.02,
+      "Try the same question",
+      "chat",
+      "Blue bag in stock?",
+      "Sold out",
+      "Stock API • 0 bags"
+    ],
+    [
+      26.36,
+      "Forward Deployed|Engineering",
+      "flow",
+      "Stock",
+      "AI",
+      "Reply"
+    ],
+    [
+      30.74,
+      "Beyond the demo",
+      "chat",
+      "Blue bag in stock?",
+      "Sold out",
+      "Stock API • 0 bags"
+    ],
+    [
+      34.79,
+      "From demo to delivery",
+      "end",
+      "Data   /   APIs   /   Testing"
+    ]
+  ],
+  "captions": [
+    [
+      0.0,
+      "Building an AI|demo is one thing.",
+      2,
+      0.71667
+    ],
+    [
+      2.9,
+      "Making it work inside|a real business?",
+      5,
+      4.21667
+    ],
+    [
+      5.38333,
+      "That’s a different|challenge.",
+      3,
+      6.11667
+    ],
+    [
+      7.41667,
+      "The AI might|be powerful.",
+      1,
+      7.56667
+    ],
+    [
+      9.46667,
+      "But what if it|can’t access",
+      5,
+      10.81667
+    ],
+    [
+      11.2,
+      "the right information,",
+      2,
+      11.66667
+    ],
+    [
+      12.8,
+      "connect to existing|systems,",
+      2,
+      13.46667
+    ],
+    [
+      15.03333,
+      "or fit the way|people actually work?",
+      5,
+      16.3
+    ],
+    [
+      18.0,
+      "Someone has to understand|the problem,",
+      5,
+      19.43333
+    ],
+    [
+      20.36667,
+      "integrate|the technology,",
+      2,
+      21.08333
+    ],
+    [
+      22.21667,
+      "test the solution,",
+      0,
+      22.28333
+    ],
+    [
+      23.55,
+      "and make sure it|works in practice.",
+      6,
+      25.08333
+    ],
+    [
+      26.31667,
+      "That’s where|Forward Deployed",
+      3,
+      28.03333
+    ],
+    [
+      28.58333,
+      "Engineering comes in.",
+      0,
+      28.88333
+    ],
+    [
+      30.85,
+      "Want to learn|how AI solutions",
+      4,
+      31.7
+    ],
+    [
+      32.63333,
+      "are built|beyond the demo?",
+      2,
+      33.41667
+    ],
+    [
+      35.21667,
+      "Explore ExcelFDE.",
+      1,
+      35.8,
+      38.88333
+    ]
+  ],
+  "sounds": [
+    [
+      3.31,
+      "tap",
+      -28
+    ],
+    [
+      7.87,
+      "tap",
+      -28
+    ],
+    [
+      13.59,
+      "connect",
+      -28
+    ],
+    [
+      18.37,
+      "tap",
+      -28
+    ],
+    [
+      22.42,
+      "confirm",
+      -28
+    ],
+    [
+      27.31,
+      "connect",
+      -28
+    ],
+    [
+      35.13,
+      "confirm",
+      -28
+    ]
+  ]
+}

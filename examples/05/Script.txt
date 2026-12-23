@@ -1,0 +1,9 @@
+Imagine an AI assistant that can answer questions using your company’s actual information.
+
+There’s a catch. The AI needs access to the right data, accurate retrieval, appropriate permissions, and a way to connect to company systems.
+
+An engineer must connect the pieces, test the answers, handle failures, and make sure the system respects access rules.
+
+That’s the difference between using an AI model and engineering a useful AI solution.
+
+Want to learn the engineering behind solutions like this? Explore ExcelFDE.

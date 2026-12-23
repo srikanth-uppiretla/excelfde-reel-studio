@@ -1,0 +1,82 @@
+1
+00:00:00,000 --> 00:00:02,400
+Ever heard
+of an AI engineer?
+
+2
+00:00:02,400 --> 00:00:04,400
+Here’s a role you
+should know about:
+
+3
+00:00:04,400 --> 00:00:06,700
+Forward Deployed
+Engineer.
+
+4
+00:00:06,700 --> 00:00:09,100
+An FDE works directly
+with customers
+
+5
+00:00:09,100 --> 00:00:11,150
+to understand
+their problems
+
+6
+00:00:11,150 --> 00:00:13,800
+and build technology
+that solves them.
+
+7
+00:00:13,800 --> 00:00:16,000
+That means
+combining software,
+
+8
+00:00:16,000 --> 00:00:17,600
+data, AI,
+
+9
+00:00:17,600 --> 00:00:19,233
+and system
+integration—and
+
+10
+00:00:19,233 --> 00:00:21,317
+taking a solution
+from an idea
+
+11
+00:00:21,317 --> 00:00:24,350
+to something people
+can actually use.
+
+12
+00:00:24,350 --> 00:00:26,800
+It’s not just
+about writing code.
+
+13
+00:00:26,800 --> 00:00:29,067
+It’s about making
+technology work
+
+14
+00:00:29,067 --> 00:00:31,933
+in the real world.
+
+15
+00:00:31,933 --> 00:00:33,800
+Curious about
+this career?
+
+16
+00:00:33,800 --> 00:00:36,450
+Discover
+the FDE Academy
+
+17
+00:00:36,450 --> 00:00:38,883
+by ExcelFDE.
+

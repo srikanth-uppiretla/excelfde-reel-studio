@@ -1,0 +1,4 @@
+@font-face{font-family:Nunito;src:url('NunitoSans.woff2');font-weight:200 1000}
+@font-face{font-family:Geist;src:url('GeistMono.woff2');font-weight:100 900}
+:root{--paper:#fbf7ee;--ink:#171b20;--lime:#c7ff2e;--line:#e2dbcf;--slate:#6b6e70;--strong:#3f464c;--sans:Nunito,Arial,sans-serif;--mono:Geist,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:500 16px var(--sans)}mark{color:inherit;background:var(--lime);padding:0 .09em}

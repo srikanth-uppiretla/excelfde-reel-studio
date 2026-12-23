@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ExcelFDE • Seven short films</title>
+<style>
+@font-face{font-family:Nunito;src:url(data:font/woff2;base64,{{FONT}});font-weight:200 1000}
+*{box-sizing:border-box}body{margin:0;color:#171b20;background:#fbf7ee;font:600 16px Nunito,Arial,sans-serif}
+main{width:min(95%,1070px);margin:auto;min-height:100svh;display:grid;grid-template-columns: min(41%,48vh) 1fr;gap:6%;align-items:center;padding:24px 0}
+video{background:#171b20;display:block;width:100%;aspect-ratio:9/16;border-radius:20px;box-shadow:0 12px 40px #27201220}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+header img{width:160px}small,span{font:600 13px monospace}h1{font-size:clamp(34px,4vw,54px);line-height:1.04;letter-spacing:-.05em;margin:12px 0 25px;font-weight:890}
+mark{background:#c7ff2e;color:inherit;padding:0 5px}
+button{color:inherit;cursor:pointer;background:none;text-align:left;width:100%;font:780 17px/1.2 Nunito,Arial,sans-serif;letter-spacing:-.02em;display:grid;grid-template-columns:30px 1fr 40px;gap:12px;align-items:center;padding:14px 12px;border:0;border-bottom:1px solid #d6cec2}
+button[aria-current=true]{border-radius:8px;color:#fbf7ee;background:#171b20}button:hover{background:#d3fc78;color:#171b20}
+button span:last-child{text-align:right}button[aria-current=true] span:first-child{color:#c7ff2e}footer{margin-top:24px;display:flex;gap:10px;justify-content:space-between;align-items:center;font-size:14px}
+a{font-weight:850;text-underline-offset:3px;color:#006852}
+@media(max-width:740px){main{display:flex;flex-direction:column;gap:22px;padding:14px 6px 26px}video{width:min(100%,36svh);border-radius:12px}section{width:100%}header{margin-bottom:15px}header img{width:130px}h1{font-size:30px;margin-bottom:14px}button{font-size:16px;gap:6px;padding:12px 6px}footer{flex-wrap:wrap}}
+</style>
+<main><video controls playsinline preload="metadata" aria-label="ExcelFDE film"></video>
+<section><header><img src="data:image/png;base64,{{LOGO}}" alt="ExcelFDE"><small>{{TOTAL}}</small></header>
+<h1>What does an<br><mark>FDE</mark> actually do?</h1>
+<nav aria-label="Films"></nav>
+<footer><label><input type="checkbox" checked> Play next automatically</label><a href="https://excelfde.com/#roadmap" target="_blank" rel="noopener">Explore the roadmap ↗</a></footer>
+</section></main>
+<script>
+const data={{DATA}},video=document.querySelector('video'),nav=document.querySelector('nav');let current=0
+function play(i,start=true){
+ current=i;video.poster='Posting files/'+data[i].number+'/thumbnail.png';video.src=encodeURIComponent(data[i].file);video.title=data[i].title
+ Array.from(nav.children).forEach((b,k)=>b.setAttribute('aria-current',String(i===k)))
+ if(start){video.play().catch(()=>{});if(innerWidth<740)video.scrollIntoView({block:'start',behavior:'smooth'})}
+}
+data.forEach((v,i)=>{let b=document.createElement('button');let left=document.createElement('span'),right=document.createElement('span');left.textContent=v.number;right.textContent=Math.floor(Math.round(v.seconds)/60)+':'+String(Math.round(v.seconds)%60).padStart(2,'0');b.append(left,v.title,right);b.onclick=()=>play(i);nav.appendChild(b)})
+video.onended=()=>{if(current<data.length-1&&document.querySelector('input').checked)play(current+1)}
+play(0,false)
+</script></html>
+

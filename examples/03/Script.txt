@@ -1,0 +1,7 @@
+You’ve learned Python. Maybe you’ve built a few projects. But can you solve a real business problem?
+
+Real applications need more than code. They need APIs, databases, debugging, system design, and often AI.
+
+The real challenge is bringing those skills together to build something useful, reliable, and ready to deploy.
+
+Ready to move beyond isolated skills? Explore the practical engineering journey at ExcelFDE FDE Academy.

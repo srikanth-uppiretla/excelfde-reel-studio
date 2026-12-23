@@ -1,0 +1,134 @@
+{
+  "number": 8,
+  "title": "Did That Order Go Through Twice",
+  "hook": "Two clicks.|Two orders?",
+  "alt": "How can a shop spot a repeated order?",
+  "goal": "Explain why a retry needs the same order ID.",
+  "seconds": 21,
+  "end": "One order.|One queue entry.",
+  "cover": 2,
+  "brand": "ExcelFDE",
+  "chapter": "API DESIGN",
+  "roadmap": false,
+  "originalPace": false,
+  "scenes": [
+    [
+      0,
+      "Did it go through?",
+      "duo",
+      "I clicked twice!"
+    ],
+    [
+      3,
+      "Watch one order",
+      "order",
+      "Copied by API",
+      "A17",
+      "A17"
+    ],
+    [
+      6.5,
+      "A second request",
+      "code",
+      "QUEUE  /  PYTHON",
+      "if key not in seen:",
+      "    seen.add(key)"
+    ],
+    [
+      10,
+      "Check the same ID",
+      "tests",
+      "ORDER A17",
+      "First send|Added",
+      "Retry|No copy"
+    ],
+    [
+      14,
+      "Still one entry",
+      "order",
+      "One entry",
+      "A17",
+      "A17"
+    ],
+    [
+      17,
+      "Explore ExcelFDE",
+      "end",
+      "Python   /   APIs"
+    ]
+  ],
+  "captions": [
+    [
+      0,
+      "I clicked twice.",
+      1,
+      0.4
+    ],
+    [
+      1.35,
+      "Did I order twice?",
+      2,
+      2
+    ],
+    [
+      3,
+      "Follow order A17.",
+      2,
+      4.2
+    ],
+    [
+      5,
+      "The first request|adds it to the queue.",
+      1,
+      5.25
+    ],
+    [
+      8,
+      "The second one|uses the same ID.",
+      5,
+      9.5
+    ],
+    [
+      11,
+      "We already saw that ID.",
+      4,
+      12.5
+    ],
+    [
+      13,
+      "So we skip it.",
+      2,
+      13.7
+    ],
+    [
+      14.5,
+      "Two clicks.|One order.",
+      3,
+      16
+    ],
+    [
+      17,
+      "Explore ExcelFDE.",
+      1,
+      17.8,
+      20.8
+    ]
+  ],
+  "sounds": [
+    [
+      3.9,
+      "tap",
+      -28
+    ],
+    [
+      10.78,
+      "confirm",
+      -28
+    ],
+    [
+      17.5,
+      "connect",
+      -29
+    ]
+  ]
+}

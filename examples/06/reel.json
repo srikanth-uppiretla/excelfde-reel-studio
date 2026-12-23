@@ -1,0 +1,273 @@
+{
+  "number": 6,
+  "title": "What Would You Learn in 12 Weeks",
+  "hook": "12 weeks.|What will you build?",
+  "alt": "How do you go from your first Python function to a capstone demo?",
+  "goal": "Explain how the six stages lead to a capstone.",
+  "seconds": 42,
+  "end": "12 weeks. 6 stages.|A practical engineering|journey.",
+  "cover": 0,
+  "brand": "FDE Academy",
+  "chapter": "FDE ACADEMY",
+  "roadmap": true,
+  "originalPace": false,
+  "scenes": [
+    [
+      0,
+      "12 weeks.|What will you build?",
+      "map",
+      "6 stages"
+    ],
+    [
+      3,
+      "Think like an engineer",
+      "desk",
+      "Ask",
+      "Map",
+      "Build"
+    ],
+    [
+      5.68,
+      "Start with the tools",
+      "code",
+      "TERMINAL  /  GIT",
+      "git add app.py",
+      "git commit -m \"Start\""
+    ],
+    [
+      9.54,
+      "Write Python",
+      "code",
+      "PYTHON  /  DESK B4",
+      "free = total - used",
+      "print(free)   # 1"
+    ],
+    [
+      11.24,
+      "Connect an API",
+      "flow",
+      "Python",
+      "API",
+      "App"
+    ],
+    [
+      14.06,
+      "Work with data",
+      "code",
+      "SQL",
+      "SELECT id FROM desks",
+      "WHERE free = 1;"
+    ],
+    [
+      15.88,
+      "Trace a failed request",
+      "code",
+      "DEBUGGING",
+      "/desk/B4    404",
+      "/desks/B4   200"
+    ],
+    [
+      17.45,
+      "Build the backend",
+      "flow",
+      "App",
+      "API",
+      "Data"
+    ],
+    [
+      19.32,
+      "Build with AI",
+      "chat",
+      "Is there a free desk?",
+      "Try desk B4.",
+      "Source • Desk list"
+    ],
+    [
+      21.84,
+      "Retrieve the evidence",
+      "doc",
+      "DESK LIST",
+      "B4 is free.",
+      "Match found"
+    ],
+    [
+      23.59,
+      "Ship a workflow",
+      "flow",
+      "Trigger",
+      "Test",
+      "Cloud"
+    ],
+    [
+      26.1,
+      "Listen to the user",
+      "duo",
+      "Can I see free desks?"
+    ],
+    [
+      27.73,
+      "Demo your capstone",
+      "road",
+      "Week 12"
+    ],
+    [
+      30.72,
+      "The FDE Academy",
+      "map",
+      "12 weeks  •  6 stages"
+    ],
+    [
+      36.8,
+      "See the roadmap",
+      "end",
+      "4 projects   /   1 capstone"
+    ]
+  ],
+  "captions": [
+    [
+      0.0,
+      "What does it take|to start thinking",
+      6,
+      1.91667
+    ],
+    [
+      2.2,
+      "like a Forward|Deployed Engineer?",
+      4,
+      3.9
+    ],
+    [
+      5.71667,
+      "Start with engineering|fundamentals.",
+      3,
+      7.0
+    ],
+    [
+      8.65,
+      "Learn your tools,|write Python,",
+      4,
+      9.96667
+    ],
+    [
+      11.0,
+      "and connect systems|through APIs.",
+      4,
+      12.58333
+    ],
+    [
+      14.1,
+      "Then work|with databases,",
+      3,
+      14.73333
+    ],
+    [
+      15.85,
+      "investigate failures,",
+      0,
+      15.86667
+    ],
+    [
+      17.28333,
+      "build backend|applications,",
+      0,
+      17.33333
+    ],
+    [
+      19.21667,
+      "and explore|AI-powered systems.",
+      2,
+      20.33333
+    ],
+    [
+      21.91667,
+      "Move into retrieval,",
+      2,
+      22.48333
+    ],
+    [
+      23.68333,
+      "automation, deployment,",
+      0,
+      23.78333
+    ],
+    [
+      26.0,
+      "customer discovery,",
+      1,
+      26.38333
+    ],
+    [
+      27.61667,
+      "and a practical|capstone project.",
+      2,
+      27.7
+    ],
+    [
+      30.66667,
+      "ExcelFDE’s FDE Academy",
+      1,
+      31.93333
+    ],
+    [
+      33.53333,
+      "follows a structured|12-week curriculum.",
+      4,
+      35.7
+    ],
+    [
+      36.88333,
+      "Explore|the program and see",
+      0,
+      36.9
+    ],
+    [
+      38.55,
+      "where the journey|can take your skills.",
+      6,
+      40.06667,
+      41.88333
+    ]
+  ],
+  "sounds": [
+    [
+      3.42,
+      "tap",
+      -28
+    ],
+    [
+      9.96,
+      "tap",
+      -28
+    ],
+    [
+      14.48,
+      "tap",
+      -28
+    ],
+    [
+      18.4,
+      "connect",
+      -28
+    ],
+    [
+      22.26,
+      "tap",
+      -28
+    ],
+    [
+      26.52,
+      "tap",
+      -28
+    ],
+    [
+      31.14,
+      "tap",
+      -28
+    ],
+    [
+      37.14,
+      "confirm",
+      -28
+    ]
+  ]
+}

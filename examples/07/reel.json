@@ -1,0 +1,248 @@
+{
+  "number": 7,
+  "title": "Stop Just Learning. Start Building",
+  "hook": "Tutorial finished.|What did you build?",
+  "alt": "Can you turn your last tutorial into something a classmate can try?",
+  "goal": "Turn a tutorial into a small project you can demonstrate.",
+  "seconds": 33,
+  "end": "Your next project|could be your|starting point.",
+  "cover": 7,
+  "brand": "FDE Academy",
+  "chapter": "FDE ACADEMY",
+  "roadmap": false,
+  "originalPace": false,
+  "scenes": [
+    [
+      0,
+      "Another tutorial?",
+      "tutorial",
+      "Watch next"
+    ],
+    [
+      2.69,
+      "What have you built?",
+      "tutorial",
+      "Start a project"
+    ],
+    [
+      5.54,
+      "Start with a blank file",
+      "desk",
+      "Idea",
+      "Code",
+      "Test"
+    ],
+    [
+      8.69,
+      "Find a campus problem",
+      "duo",
+      "Is the study room full?"
+    ],
+    [
+      10.61,
+      "Design a room counter",
+      "seats",
+      "R1",
+      "Free",
+      "3 of 4 taken"
+    ],
+    [
+      12.51,
+      "Try a full room",
+      "code",
+      "PYTHON  /  BUG",
+      "used = total = 4",
+      "used > total   # False"
+    ],
+    [
+      14.04,
+      "Fix the boundary",
+      "code",
+      "PYTHON  /  FIX",
+      "used = total = 4",
+      "used >= total  # True"
+    ],
+    [
+      16.18,
+      "Give it a test",
+      "tests",
+      "ROOM R1",
+      "3 of 4|Space",
+      "4 of 4|Full"
+    ],
+    [
+      18.38,
+      "Connect the app",
+      "flow",
+      "Count",
+      "API",
+      "App"
+    ],
+    [
+      20.87,
+      "Show a classmate",
+      "seats",
+      "R1",
+      "Full",
+      "4 of 4 taken"
+    ],
+    [
+      22.84,
+      "Try a different input",
+      "seats",
+      "R1",
+      "Free",
+      "3 of 4 taken"
+    ],
+    [
+      24.72,
+      "Your next step?",
+      "desk",
+      "Code",
+      "Test",
+      "Demo"
+    ],
+    [
+      26.72,
+      "Start your project",
+      "end",
+      "Projects   /   Capstone"
+    ]
+  ],
+  "captions": [
+    [
+      0.0,
+      "How many tutorials|have you watched?",
+      2,
+      0.58333
+    ],
+    [
+      2.65,
+      "More importantly,",
+      1,
+      2.73333
+    ],
+    [
+      3.8,
+      "what have you built?",
+      3,
+      4.6
+    ],
+    [
+      5.56667,
+      "Watching someone|build an application",
+      2,
+      6.36667
+    ],
+    [
+      7.68333,
+      "is different from",
+      1,
+      8.0
+    ],
+    [
+      8.76667,
+      "understanding|the problem,",
+      2,
+      9.91667
+    ],
+    [
+      10.7,
+      "designing the solution,",
+      0,
+      10.7
+    ],
+    [
+      12.46667,
+      "writing the code,",
+      2,
+      13.1
+    ],
+    [
+      13.83333,
+      "and fixing what breaks.",
+      3,
+      14.81667
+    ],
+    [
+      16.05,
+      "Develop those|practical skills",
+      3,
+      17.08333
+    ],
+    [
+      17.83333,
+      "through a structured|engineering curriculum",
+      3,
+      18.93333
+    ],
+    [
+      20.53333,
+      "and work toward|a project",
+      4,
+      21.58333
+    ],
+    [
+      22.73333,
+      "you can demonstrate.",
+      2,
+      23.41667
+    ],
+    [
+      24.78333,
+      "Ready to take|your next step?",
+      0,
+      24.78333
+    ],
+    [
+      27.05,
+      "Explore the FDE Academy",
+      2,
+      28.3
+    ],
+    [
+      29.76667,
+      "by ExcelFDE.",
+      1,
+      30.13333,
+      32.88333
+    ]
+  ],
+  "sounds": [
+    [
+      3.11,
+      "tap",
+      -28
+    ],
+    [
+      9.11,
+      "tap",
+      -28
+    ],
+    [
+      12.93,
+      "tap",
+      -28
+    ],
+    [
+      16.52,
+      "confirm",
+      -28
+    ],
+    [
+      21.21,
+      "confirm",
+      -28
+    ],
+    [
+      25.14,
+      "tap",
+      -28
+    ],
+    [
+      27.06,
+      "confirm",
+      -28
+    ]
+  ]
+}

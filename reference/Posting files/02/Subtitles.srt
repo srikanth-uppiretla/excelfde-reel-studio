@@ -1,0 +1,81 @@
+1
+00:00:00,000 --> 00:00:02,900
+Building an AI
+demo is one thing.
+
+2
+00:00:02,900 --> 00:00:05,383
+Making it work inside
+a real business?
+
+3
+00:00:05,383 --> 00:00:07,417
+That’s a different
+challenge.
+
+4
+00:00:07,417 --> 00:00:09,467
+The AI might
+be powerful.
+
+5
+00:00:09,467 --> 00:00:11,200
+But what if it
+can’t access
+
+6
+00:00:11,200 --> 00:00:12,800
+the right information,
+
+7
+00:00:12,800 --> 00:00:15,033
+connect to existing
+systems,
+
+8
+00:00:15,033 --> 00:00:18,000
+or fit the way
+people actually work?
+
+9
+00:00:18,000 --> 00:00:20,367
+Someone has to understand
+the problem,
+
+10
+00:00:20,367 --> 00:00:22,217
+integrate
+the technology,
+
+11
+00:00:22,217 --> 00:00:23,550
+test the solution,
+
+12
+00:00:23,550 --> 00:00:26,317
+and make sure it
+works in practice.
+
+13
+00:00:26,317 --> 00:00:28,583
+That’s where
+Forward Deployed
+
+14
+00:00:28,583 --> 00:00:30,850
+Engineering comes in.
+
+15
+00:00:30,850 --> 00:00:32,633
+Want to learn
+how AI solutions
+
+16
+00:00:32,633 --> 00:00:35,217
+are built
+beyond the demo?
+
+17
+00:00:35,217 --> 00:00:38,883
+Explore ExcelFDE.
+

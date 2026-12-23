@@ -1,0 +1,70 @@
+1
+00:00:00,000 --> 00:00:01,700
+You’ve learned Python.
+
+2
+00:00:01,700 --> 00:00:03,883
+Maybe you’ve built
+a few projects.
+
+3
+00:00:03,883 --> 00:00:07,000
+But can you solve
+a real business problem?
+
+4
+00:00:07,000 --> 00:00:09,700
+Real applications
+need more than code.
+
+5
+00:00:09,700 --> 00:00:11,800
+They need APIs,
+databases,
+
+6
+00:00:11,800 --> 00:00:13,683
+debugging,
+system design,
+
+7
+00:00:13,683 --> 00:00:15,467
+and often AI.
+
+8
+00:00:15,467 --> 00:00:16,883
+The real challenge is
+
+9
+00:00:16,883 --> 00:00:18,683
+bringing those
+skills together
+
+10
+00:00:18,683 --> 00:00:20,450
+to build
+something useful,
+
+11
+00:00:20,450 --> 00:00:23,333
+reliable, and ready
+to deploy.
+
+12
+00:00:23,333 --> 00:00:25,883
+Ready to move beyond
+isolated skills?
+
+13
+00:00:25,883 --> 00:00:28,300
+Explore the practical
+engineering journey
+
+14
+00:00:28,300 --> 00:00:30,617
+at ExcelFDE
+
+15
+00:00:30,617 --> 00:00:33,883
+FDE Academy.
+

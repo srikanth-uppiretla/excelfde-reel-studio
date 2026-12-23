@@ -1,0 +1,9 @@
+What does it take to start thinking like a Forward Deployed Engineer?
+
+Start with engineering fundamentals. Learn your tools, write Python, and connect systems through APIs.
+
+Then work with databases, investigate failures, build backend applications, and explore AI-powered systems.
+
+Move into retrieval, automation, deployment, customer discovery, and a practical capstone project.
+
+ExcelFDE’s FDE Academy follows a structured 12-week curriculum. Explore the program and see where the journey can take your skills.

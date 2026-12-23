@@ -1,0 +1,7 @@
+How many tutorials have you watched? More importantly, what have you built?
+
+Watching someone build an application is different from understanding the problem, designing the solution, writing the code, and fixing what breaks.
+
+Develop those practical skills through a structured engineering curriculum and work toward a project you can demonstrate.
+
+Ready to take your next step? Explore the FDE Academy by ExcelFDE.

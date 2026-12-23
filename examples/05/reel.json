@@ -1,0 +1,281 @@
+{
+  "number": 5,
+  "title": "What Happens When an AI Agent Meets a Real Business",
+  "hook": "Can AI answer|a policy question?",
+  "alt": "Which document should an assistant check before it answers you?",
+  "goal": "Use only permitted sources and show the evidence for an answer.",
+  "seconds": 39.5,
+  "end": "AI + data + integration|+ engineering.",
+  "cover": 10,
+  "brand": "ExcelFDE",
+  "chapter": "AI APPLICATIONS",
+  "roadmap": false,
+  "originalPace": false,
+  "scenes": [
+    [
+      0,
+      "Ask the assistant",
+      "chat",
+      "What is our leave policy?",
+      "Checking…",
+      "Employee question"
+    ],
+    [
+      2.96,
+      "Where is the answer?",
+      "docs",
+      "Leave",
+      "Travel",
+      "Payroll"
+    ],
+    [
+      5.73,
+      "No source yet",
+      "flow",
+      "Chat",
+      "API",
+      "Files",
+      "off"
+    ],
+    [
+      7.46,
+      "Choose a source",
+      "docs",
+      "Leave",
+      "Travel",
+      "Payroll"
+    ],
+    [
+      10.05,
+      "Find the right section",
+      "doc",
+      "STAFF GUIDE  /  § 2",
+      "Use the HR portal.",
+      "Leave requests"
+    ],
+    [
+      11.86,
+      "Check access",
+      "tests",
+      "EMPLOYEE ACCOUNT",
+      "Staff guide|Allowed",
+      "Payroll|Blocked"
+    ],
+    [
+      13.42,
+      "Connect the app",
+      "flow",
+      "Chat",
+      "API",
+      "Guide"
+    ],
+    [
+      16.58,
+      "Ground the answer",
+      "flow",
+      "Guide",
+      "AI",
+      "Reply"
+    ],
+    [
+      18.98,
+      "What if it fails?",
+      "tests",
+      "RETRIEVAL TEST",
+      "No source|No reply",
+      "Guide § 2|Answer"
+    ],
+    [
+      21.65,
+      "Keep private files out",
+      "tests",
+      "ACCESS TEST",
+      "Employee|Guide only",
+      "Guest|Blocked"
+    ],
+    [
+      25.14,
+      "An answer you can check",
+      "chat",
+      "How do I request leave?",
+      "Use the HR portal.",
+      "Staff guide • § 2"
+    ],
+    [
+      28.19,
+      "Open the source",
+      "doc",
+      "STAFF GUIDE  /  § 2",
+      "Use the HR portal.",
+      "Source verified"
+    ],
+    [
+      31.58,
+      "From model to app",
+      "flow",
+      "Access",
+      "Guide",
+      "Answer"
+    ],
+    [
+      35.19,
+      "Build with evidence",
+      "end",
+      "AI   /   Retrieval   /   APIs"
+    ]
+  ],
+  "captions": [
+    [
+      0.0,
+      "Imagine an AI assistant",
+      2,
+      0.83333
+    ],
+    [
+      1.63333,
+      "that can answer|questions",
+      3,
+      2.46667
+    ],
+    [
+      3.1,
+      "using your company’s|actual information.",
+      4,
+      4.3
+    ],
+    [
+      5.8,
+      "There’s a catch.",
+      0,
+      5.8
+    ],
+    [
+      7.38333,
+      "The AI needs access|to the right data,",
+      3,
+      8.18333
+    ],
+    [
+      10.03333,
+      "accurate retrieval,",
+      1,
+      10.53333
+    ],
+    [
+      11.68333,
+      "appropriate|permissions,",
+      1,
+      12.06667
+    ],
+    [
+      13.36667,
+      "and a way to connect|to company systems.",
+      7,
+      15.1
+    ],
+    [
+      16.5,
+      "An engineer must|connect the pieces,",
+      1,
+      16.6
+    ],
+    [
+      19.0,
+      "test the answers,",
+      0,
+      19.03333
+    ],
+    [
+      20.33333,
+      "handle failures,",
+      1,
+      20.7
+    ],
+    [
+      21.48333,
+      "and make sure|the system respects",
+      5,
+      22.7
+    ],
+    [
+      23.15,
+      "access rules.",
+      0,
+      23.2
+    ],
+    [
+      25.08333,
+      "That’s the difference|between",
+      2,
+      25.68333
+    ],
+    [
+      26.4,
+      "using an AI model",
+      2,
+      27.08333
+    ],
+    [
+      28.05,
+      "and engineering|a useful AI solution.",
+      1,
+      28.28333
+    ],
+    [
+      31.61667,
+      "Want to learn|the engineering",
+      4,
+      32.41667
+    ],
+    [
+      33.03333,
+      "behind solutions|like this?",
+      1,
+      33.43333
+    ],
+    [
+      35.43333,
+      "Explore ExcelFDE.",
+      1,
+      35.95,
+      39.38333
+    ]
+  ],
+  "sounds": [
+    [
+      3.38,
+      "tap",
+      -28
+    ],
+    [
+      7.88,
+      "tap",
+      -28
+    ],
+    [
+      12.2,
+      "confirm",
+      -28
+    ],
+    [
+      17.53,
+      "connect",
+      -28
+    ],
+    [
+      21.99,
+      "confirm",
+      -28
+    ],
+    [
+      28.61,
+      "tap",
+      -28
+    ],
+    [
+      35.53,
+      "confirm",
+      -28
+    ]
+  ]
+}

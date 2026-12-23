@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ExcelFDE · Recording</title>
+<style>
+{{BRAND}}
+body{height:100dvh;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden}
+header,footer,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer{padding:16px 4vw;background:var(--paper);justify-content:space-between}
+header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line)}
+header img{width:128px;display:block}h1{font-size:20px;margin:0;font-weight:800}
+button,select{font:750 16px var(--sans);color:var(--ink);border:1px solid var(--line);background:transparent;padding:10px 16px;border-radius:10px;cursor:pointer}
+#play{background:var(--lime);border-color:transparent;min-width:108px}
+#window{position:relative;overflow:hidden;mask-image:linear-gradient(transparent,black 17%,black 78%,transparent);touch-action:none}
+#read{position:absolute;top:0;left:50%;width:min(82%,23em);white-space:pre-line;font-size:clamp(28px,4vw,54px);line-height:1.32;font-weight:700;letter-spacing:-.025em;will-change:transform}
+#pointer{position:absolute;top:30%;left:3%;height:28px;width:9px;background:var(--ink);box-shadow:6px 0 var(--lime);transform:translateY(-50%)}
+#bar{position:absolute;height:4px;left:0;top:0;background:var(--ink)}
+label,time,small{font:550 13px var(--mono);letter-spacing:.015em}label{display:grid;gap:6px}input{width:130px;accent-color:var(--ink);margin:0}time{min-width:105px}dialog{border:1px solid var(--line);max-width:min(90vw,440px);padding:26px;background:var(--paper);color:inherit;border-radius:15px}dialog::backdrop{background:#171b2070}
+#tips{white-space:pre-line;line-height:1.7}#seek{width:100%;height:5px}
+@media(max-width:750px){header,footer{padding:10px 4%;gap:8px}header img{width:96px}h1,small{display:none}.row{gap:7px}button,select{font-size:14px;padding:8px 10px}#play{min-width:78px}input{width:112px}label,time{font-size:12px}#sizeRow{width:100%;justify-content:space-between}}
+</style>
+<header><div class="row"><img alt="ExcelFDE" src="{{LOGO}}"><h1 id="title"></h1></div>
+<div class="row"><select id="take" aria-label="Opening"><option value="0">A · Recommended</option><option value="1">B · Alternative</option></select><button id="help">Reading tips</button></div></header>
+<main id="window"><div id="pointer"></div><div id="read"></div></main>
+<footer><input type="range" id="seek" min="0" max="10000" value="0" aria-label="Reading position">
+<div class="row"><button id="play">Play</button><button id="restart">Restart</button><time id="clock"></time></div>
+<small>Space to pause · ↑ ↓ to move</small><div class="row" id="sizeRow"><label>Speed <output id="rate"></output><input id="speed" type="range" min="80" max="190" value="130"></label><label>Font size <output id="font"></output><input id="size" type="range" min="22" max="82" value="48"></label></div></footer>
+<dialog id="dialog"><h2>Before you record</h2><p id="tips"></p><p>Speak to one friend. Give the opening question a beat. If you stumble, pause and repeat the whole sentence.</p><button id="close">Back to script</button></dialog>
+<script>
+const data={{READ}}, $=id=>document.getElementById(id), read=$('read'), box=$('window');
+$('title').textContent=data.title;$('tips').textContent=data.guide.join('\n');
+let pos=0,active=false,last=0,lines=[],count=0;
+$('size').value=innerWidth<600?30:innerWidth<950?38:48;
+function layout(){
+ read.style.fontSize=$('size').value+'px';$('font').value=$('size').value+' px';
+ const r=document.createRange(),node=read.firstChild,top=read.getBoundingClientRect().top;lines=[];count=0;
+ for(const word of node.data.matchAll(/\S+/g)){
+   r.setStart(node,word.index);r.setEnd(node,word.index+word[0].length);
+   const rect=r.getBoundingClientRect(),y=rect.top-top+rect.height/2;
+   if(!lines.length||Math.abs(lines.at(-1).y-y)>3)lines.push({n:count,y});count++;
+ }
+ lines.push({n:count,y:lines.at(-1).y});paint();
+}
+function stamp(t){return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')}
+function paint(){
+ const n=pos*count,i=Math.max(0,lines.findLastIndex(l=>l.n<=n)),a=lines[i],b=lines[i+1]||a;
+ const y=a.y+(b.y-a.y)*(n-a.n)/Math.max(1,b.n-a.n);
+ read.style.transform='translate(-50%,'+(box.clientHeight*.3-y)+'px)';
+ const total=count*60/+$('speed').value;$('clock').textContent=stamp(pos*total)+' / '+stamp(total);
+ $('rate').value=$('speed').value+' wpm';$('seek').value=pos*10000
+}
+function run(on){active=on;last=performance.now();$('play').textContent=on?'Pause':pos===1?'Replay':'Play'}
+function frame(now){if(active){pos=Math.min(1,pos+Math.max(0,now-last)*$('speed').value/(60000*count));last=now;paint();if(pos>=1)run(false)}requestAnimationFrame(frame)}
+function reset(){pos=0;run(false);read.textContent=[data.openings[+$('take').value],...data.body].join('\n\n');layout()}
+$('play').onclick=()=>{if(pos===1)pos=0;run(!active)};$('restart').onclick=$('take').onchange=reset;
+$('seek').oninput=()=>{pos=$('seek').value/10000;run(false);paint()};$('size').oninput=layout;$('speed').oninput=paint;
+$('help').onclick=()=>{run(false);$('dialog').showModal()};$('close').onclick=()=>$('dialog').close();
+document.onkeydown=e=>{if($('dialog').open||e.target.tagName==='SELECT')return;
+ if(e.code==='Space'){e.preventDefault();if(!e.repeat)$('play').click()}
+ if(e.code==='Home')reset();
+ if(['ArrowUp','ArrowDown'].includes(e.code)&&e.target.tagName!=='INPUT'){e.preventDefault();pos=Math.min(1,Math.max(0,pos+(e.code==='ArrowUp'?-4:4)/count));paint()}};
+document.onvisibilitychange=()=>{if(document.hidden)run(false)};onresize=layout;reset();document.fonts.ready.then(layout);requestAnimationFrame(frame);
+</script></html>

@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:01,633
+Imagine an AI assistant
+
+2
+00:00:01,633 --> 00:00:03,100
+that can answer
+questions
+
+3
+00:00:03,100 --> 00:00:05,800
+using your company’s
+actual information.
+
+4
+00:00:05,800 --> 00:00:07,383
+There’s a catch.
+
+5
+00:00:07,383 --> 00:00:10,033
+The AI needs access
+to the right data,
+
+6
+00:00:10,033 --> 00:00:11,683
+accurate retrieval,
+
+7
+00:00:11,683 --> 00:00:13,367
+appropriate
+permissions,
+
+8
+00:00:13,367 --> 00:00:16,500
+and a way to connect
+to company systems.
+
+9
+00:00:16,500 --> 00:00:19,000
+An engineer must
+connect the pieces,
+
+10
+00:00:19,000 --> 00:00:20,333
+test the answers,
+
+11
+00:00:20,333 --> 00:00:21,483
+handle failures,
+
+12
+00:00:21,483 --> 00:00:23,150
+and make sure
+the system respects
+
+13
+00:00:23,150 --> 00:00:25,083
+access rules.
+
+14
+00:00:25,083 --> 00:00:26,400
+That’s the difference
+between
+
+15
+00:00:26,400 --> 00:00:28,050
+using an AI model
+
+16
+00:00:28,050 --> 00:00:31,617
+and engineering
+a useful AI solution.
+
+17
+00:00:31,617 --> 00:00:33,033
+Want to learn
+the engineering
+
+18
+00:00:33,033 --> 00:00:35,433
+behind solutions
+like this?
+
+19
+00:00:35,433 --> 00:00:39,383
+Explore ExcelFDE.
+

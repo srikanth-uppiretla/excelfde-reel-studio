@@ -1,0 +1,15 @@
+I clicked twice. Did I order twice?
+
+Follow order A17.
+
+The first request adds it to the queue.
+
+The second one uses the same ID.
+
+We already saw that ID.
+
+So we skip it.
+
+Two clicks. One order.
+
+Explore ExcelFDE.
